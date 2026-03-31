@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "entries": {
+      "dragdropdo": {
+        "enabled": true,
+        "apiKey": "d3_live_your_key_here",
+        "env": {
+          "D3_API_KEY": "d3_live_your_key_here"
+        }
+      }
+    }
+  }
+}
